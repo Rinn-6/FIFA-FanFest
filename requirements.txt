@@ -1,0 +1,7 @@
+langdetect
+vaderSentiment
+beautifulsoup4
+requests
+nltk
+streamlit
+plotly
