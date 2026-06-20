@@ -25,7 +25,7 @@ for video in search_response["items"]:
         comment_response = youtube.commentThreads().list(
             part = "snippet",
             videoId = v_id,
-            maxResults=100
+            maxResults=200
         ).execute()
         
         for item in comment_response["items"]:
